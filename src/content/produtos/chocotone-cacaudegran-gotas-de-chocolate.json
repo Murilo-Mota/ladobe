@@ -1,0 +1,13 @@
+{
+  "imagens": [
+    "../../assets/uploads/panetone-lado-vermelho.jpeg"
+  ],
+  "destaque": false,
+  "ordem": 0,
+  "ativo": true,
+  "imagem": "../../assets/uploads/panetone-lado-branco.jpeg",
+  "categoria": "especial-de-natal",
+  "resumo": "Caixa 400gr",
+  "nome": "Chocotone CacauDegran Gotas de Chocolate ",
+  "disponivel_na_cesta": true
+}
