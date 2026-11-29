@@ -1,0 +1,13 @@
+{
+  "imagens": [],
+  "destaque": false,
+  "descricao": "",
+  "ordem": 3,
+  "preco": 34.9,
+  "ativo": true,
+  "imagem": "../../assets/uploads/caixa-12.jpeg",
+  "categoria": "chocolates",
+  "resumo": "Caixa Craft com 12 bombons sortidos",
+  "nome": "Caixa de bombom CacauDegran Com 12",
+  "disponivel_na_cesta": true
+}
