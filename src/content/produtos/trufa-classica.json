@@ -1,13 +1,13 @@
 {
-  "nome": "Trufa Clássica",
-  "categoria": "chocolates",
-  "resumo": "Trufa com cobertura lisa",
-  "descricao": "",
-  "imagem": "../../assets/uploads/trufa.jpg",
   "imagens": [],
-  "preco": null,
   "destaque": true,
-  "disponivel_na_cesta": true,
+  "descricao": "",
+  "ordem": 2,
+  "preco": 8.49,
   "ativo": true,
-  "ordem": 2
+  "imagem": "../../assets/uploads/pao-de-mel.jpeg",
+  "categoria": "chocolates",
+  "resumo": "Pão de Mel",
+  "nome": "Pão de Mel Cacaudegran 100gr",
+  "disponivel_na_cesta": true
 }
