@@ -1,0 +1,8 @@
+{
+  "ordem": 5,
+  "ativo": true,
+  "nome": "Especial de Natal",
+  "icone": "coracao",
+  "descricao": "Produtos sazonais de Natal",
+  "imagem": "../../assets/uploads/panetone.avif"
+}
