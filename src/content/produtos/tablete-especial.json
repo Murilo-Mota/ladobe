@@ -1,13 +1,13 @@
 {
-  "nome": "Tablete Especial",
-  "categoria": "chocolates",
-  "resumo": "Tablete para compartilhar",
-  "descricao": "",
-  "imagem": "../../assets/uploads/tablete.jpg",
   "imagens": [],
-  "preco": null,
   "destaque": false,
-  "disponivel_na_cesta": true,
+  "descricao": "Opções: Com chocolate ao Leite, Com Chocolate Meio Amargo, Com Chocolate Branco, Mista. Consultar Disponibilidade",
+  "ordem": 1,
+  "preco": 19.9,
   "ativo": true,
-  "ordem": 1
+  "imagem": "../../assets/uploads/whatsapp-image-2026-11-29-at-15.51.35.jpeg",
+  "categoria": "chocolates",
+  "resumo": "Alfajor",
+  "nome": "Alfajor CacauDegran c/3",
+  "disponivel_na_cesta": true
 }
