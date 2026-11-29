@@ -1,13 +1,13 @@
 {
-  "nome": "Bombom Frutas Vermelhas",
-  "categoria": "chocolates",
-  "resumo": "Bombom com cobertura crocante",
-  "descricao": "",
-  "imagem": "../../assets/uploads/bombom.jpg",
   "imagens": [],
-  "preco": null,
   "destaque": false,
-  "disponivel_na_cesta": true,
+  "descricao": "",
+  "ordem": 3,
+  "preco": 49.9,
   "ativo": true,
-  "ordem": 3
+  "imagem": "../../assets/uploads/caixa-maarrom-8.jpeg",
+  "categoria": "chocolates",
+  "resumo": "Caixa decorada com 8 bombons sortidos",
+  "nome": "Caixa de bombom CacauDegran Com 8",
+  "disponivel_na_cesta": true
 }
