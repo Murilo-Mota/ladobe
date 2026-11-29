@@ -1,13 +1,15 @@
 {
-  "nome": "Caixa Presente Lado Bê",
-  "categoria": "presentes",
-  "resumo": "Caixa assinada com laço dourado",
-  "descricao": "",
-  "imagem": "../../assets/uploads/caixa.jpg",
-  "imagens": [],
-  "preco": null,
+  "imagens": [
+    "../../assets/uploads/detalhe-lado-be.jpeg"
+  ],
   "destaque": true,
-  "disponivel_na_cesta": true,
+  "descricao": "Contem duas caixas de bombom CacauDegran 48g ",
+  "ordem": 13,
+  "preco": null,
   "ativo": true,
-  "ordem": 13
+  "imagem": "../../assets/uploads/momento-degran.jpeg",
+  "categoria": "presentes",
+  "resumo": "",
+  "nome": "Momento Degran c/2 Caixas de bombom",
+  "disponivel_na_cesta": true
 }
