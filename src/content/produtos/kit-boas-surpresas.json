@@ -1,13 +1,13 @@
 {
-  "nome": "Kit Boas Surpresas",
-  "categoria": "presentes",
-  "resumo": "Combinação para presentear",
-  "descricao": "",
-  "imagem": "../../assets/uploads/kit.jpg",
   "imagens": [],
-  "preco": null,
   "destaque": false,
-  "disponivel_na_cesta": true,
+  "descricao": "Presente montado em uma belíssima bolsa com os itens que você preferir.",
+  "ordem": 14,
+  "preco": null,
   "ativo": true,
-  "ordem": 14
+  "imagem": "../../assets/uploads/bolsa-transparente.jpeg",
+  "categoria": "presentes",
+  "resumo": "Combinação para presentear - sugestão",
+  "nome": "Kit Doce Surpresa",
+  "disponivel_na_cesta": true
 }
