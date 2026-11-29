@@ -1,13 +1,13 @@
 {
-  "nome": "Barra Cacaudegran",
-  "categoria": "chocolates",
-  "resumo": "Chocolate em barra para degustar",
-  "descricao": "",
-  "imagem": "../../assets/uploads/barra.jpg",
   "imagens": [],
-  "preco": null,
   "destaque": true,
-  "disponivel_na_cesta": true,
+  "descricao": "Consultar sabores.",
+  "ordem": 0,
+  "preco": 24.9,
   "ativo": true,
-  "ordem": 0
+  "imagem": "../../assets/uploads/whatsapp-image-2026-11-29-at-15.50.10.jpeg",
+  "categoria": "chocolates",
+  "resumo": "Chocolates barra 100gr",
+  "nome": "Barra Cacaudegran 100gr",
+  "disponivel_na_cesta": true
 }
