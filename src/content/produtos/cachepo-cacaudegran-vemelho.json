@@ -1,0 +1,13 @@
+{
+  "imagens": [],
+  "destaque": false,
+  "descricao": "Produtos CacauDegran selecionados e embalados em um belo cachepô - pronto para presentear!",
+  "ordem": 14,
+  "preco": 59.9,
+  "ativo": true,
+  "imagem": "../../assets/uploads/cachepo-cacaudegran.jpeg",
+  "categoria": "presentes",
+  "resumo": "Combinação para presentear - pronto",
+  "nome": "Cachepo Cacaudegran Vemelho",
+  "disponivel_na_cesta": true
+}
