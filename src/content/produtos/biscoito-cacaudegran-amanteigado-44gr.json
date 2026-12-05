@@ -1,0 +1,15 @@
+{
+  "imagens": [
+    "../../assets/uploads/biscoito-2.jpeg"
+  ],
+  "destaque": false,
+  "descricao": "",
+  "ordem": 2,
+  "preco": 15.9,
+  "ativo": true,
+  "imagem": "../../assets/uploads/biscoito.jpeg",
+  "categoria": "especial-de-natal",
+  "resumo": "Biscoito Amanteigado com recheio de Chocolate",
+  "nome": "Biscoito CacauDegran Amanteigado 44Gr",
+  "disponivel_na_cesta": true
+}
