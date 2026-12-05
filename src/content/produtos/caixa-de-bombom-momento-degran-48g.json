@@ -1,0 +1,16 @@
+{
+  "imagens": [
+    "../../assets/uploads/momento-branco.jpeg",
+    "../../assets/uploads/momento-meio-amargo.jpeg"
+  ],
+  "destaque": false,
+  "descricao": "Sabores disponíveis, Ao Leite, Meio Amargo, Branco.",
+  "ordem": 2,
+  "preco": 14.9,
+  "ativo": true,
+  "imagem": "../../assets/uploads/momento-ao-leite.jpeg",
+  "categoria": "chocolates",
+  "resumo": "Contém 6 bombons 8gr",
+  "nome": "Caixa De Bombom Momento Degran 48g",
+  "disponivel_na_cesta": true
+}
