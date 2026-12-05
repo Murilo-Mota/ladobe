@@ -1,0 +1,15 @@
+{
+  "imagens": [
+    "../../assets/uploads/bombonier-2.jpeg"
+  ],
+  "destaque": false,
+  "descricao": "",
+  "ordem": 2,
+  "preco": 15.9,
+  "ativo": true,
+  "imagem": "../../assets/uploads/bobonier-cbombom.jpeg",
+  "categoria": "presentes",
+  "resumo": "Bombonier em vidro com 2 bombons de 8gr",
+  "nome": "Bombonier com bombom CacauDegran",
+  "disponivel_na_cesta": true
+}
