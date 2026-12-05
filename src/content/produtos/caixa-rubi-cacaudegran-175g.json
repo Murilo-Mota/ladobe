@@ -1,0 +1,12 @@
+{
+  "imagens": [],
+  "destaque": false,
+  "ordem": 2,
+  "preco": 39.9,
+  "ativo": true,
+  "imagem": "../../assets/uploads/rubi-2.jpeg",
+  "categoria": "chocolates",
+  "resumo": "Contém 7 trufas tradicionais",
+  "nome": "CAIXA RUBI CACAUDEGRAN 175G",
+  "disponivel_na_cesta": true
+}
