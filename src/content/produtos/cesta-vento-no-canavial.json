@@ -1,0 +1,13 @@
+{
+  "nome": "Cesta Vento no Canavial",
+  "categoria": "presentes",
+  "resumo": "Cesta completa para compartilhar",
+  "descricao": "Cesta completa para compartilhar.\n\nO que vem na cesta:\n• 1x Almofada Crespinho 60g ao leite\n• 1x Trufa 25g pistache\n• 1x Trufa 25g tradicional\n• 1x Suco de uva tinto Hugo Pietro 300ml\n• 5x Bombom 8g sortido\n• 1x Barra 20g ao leite com café\n• 1x Barra 20g ao leite\n• 1x Barra 20g branco com cookies\n• 1x Barra 20g meio amargo\n• 1x Geleia Essências dos Canyons 170g\n\nEmbalagem: Cesta piquenique com tecido",
+  "imagem": "../../assets/uploads/cesta-vento-no-canavial.webp",
+  "imagens": [],
+  "preco": 140.0,
+  "destaque": false,
+  "disponivel_na_cesta": false,
+  "ativo": true,
+  "ordem": 30
+}

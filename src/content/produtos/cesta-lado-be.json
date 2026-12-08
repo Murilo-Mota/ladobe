@@ -1,0 +1,13 @@
+{
+  "nome": "Cesta Lado Bê",
+  "categoria": "presentes",
+  "resumo": "Madeira, espumante e chocolates",
+  "descricao": "Madeira, espumante e chocolates.\n\nO que vem na cesta:\n• 1x Espumante Dolce Vita Moscatel 269ml\n• 1x Barra 20g ao leite com confeitos\n• 1x Barra 20g branco com cookies\n• 3x Bombom 8g sortido\n• 1x Alfajor 55g ao leite\n\nEmbalagem: Caixa de madeira Lado Bê 20x15",
+  "imagem": "../../assets/uploads/cesta-lado-be.webp",
+  "imagens": [],
+  "preco": 59.9,
+  "destaque": false,
+  "disponivel_na_cesta": false,
+  "ativo": true,
+  "ordem": 24
+}

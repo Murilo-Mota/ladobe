@@ -1,13 +1,16 @@
 {
-  "imagens": [],
+  "imagens": [
+    "../../assets/uploads/alfajor-cacaudegran-55gr-sabor-branco.webp",
+    "../../assets/uploads/alfajor-cacaudegran-55gr-sabor-meio-amargo.webp"
+  ],
   "destaque": false,
-  "descricao": "Opções: Com chocolate ao Leite, Com Chocolate Meio Amargo, Com Chocolate Branco, Mista. Consultar Disponibilidade",
+  "descricao": "Sabores: Ao Leite, Branco, Meio Amargo.\nConsulte a disponibilidade.",
   "ordem": 1,
-  "preco": 19.9,
+  "preco": 7.99,
   "ativo": true,
-  "imagem": "../../assets/uploads/whatsapp-image-2026-11-29-at-15.51.35.jpeg",
+  "imagem": "../../assets/uploads/alfajor-cacaudegran-55gr-sabor-ao-leite.webp",
   "categoria": "chocolates",
-  "resumo": "Alfajor",
-  "nome": "Alfajor CacauDegran c/3",
+  "resumo": "Alfajor 55g",
+  "nome": "Alfajor Cacaudegran 55gr",
   "disponivel_na_cesta": true
 }

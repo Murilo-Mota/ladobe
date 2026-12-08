@@ -1,0 +1,15 @@
+{
+  "nome": "Pipoca com Chocolate Cacaudegran 60gr",
+  "categoria": "chocolates",
+  "resumo": "60g",
+  "descricao": "Sabores: Ao Leite, Branco.\nConsulte a disponibilidade.",
+  "imagem": "../../assets/uploads/pipoca-com-chocolate-cacaudegran-60gr-sabor-ao-leite.webp",
+  "imagens": [
+    "../../assets/uploads/pipoca-com-chocolate-cacaudegran-60gr-sabor-branco.webp"
+  ],
+  "preco": 11.9,
+  "destaque": false,
+  "disponivel_na_cesta": true,
+  "ativo": true,
+  "ordem": 42
+}

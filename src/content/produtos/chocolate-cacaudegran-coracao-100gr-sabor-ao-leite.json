@@ -1,0 +1,13 @@
+{
+  "nome": "Chocolate Cacaudegran Coração 100gr Sabor Ao Leite",
+  "categoria": "chocolates",
+  "resumo": "100g",
+  "descricao": "",
+  "imagem": "../../assets/uploads/chocolate-cacaudegran-coracao-100gr-sabor-ao-leite.webp",
+  "imagens": [],
+  "preco": 28.9,
+  "destaque": false,
+  "disponivel_na_cesta": true,
+  "ativo": true,
+  "ordem": 38
+}

@@ -1,0 +1,13 @@
+{
+  "nome": "Moedas de Chocolate Cacaudegran Saquinho 50gr",
+  "categoria": "especial-de-natal",
+  "resumo": "Saquinho 50g",
+  "descricao": "",
+  "imagem": "../../assets/uploads/moedas-de-chocolate-cacaudegran-saquinho-50gr.webp",
+  "imagens": [],
+  "preco": 24.9,
+  "destaque": false,
+  "disponivel_na_cesta": true,
+  "ativo": true,
+  "ordem": 33
+}

@@ -1,0 +1,24 @@
+{
+  "nome": "Chocolate Cacaudegran Barra 20gr",
+  "categoria": "chocolates",
+  "resumo": "Chocolates barra 20gr",
+  "descricao": "Sabores: Ao Leite, Ao Leite com Amendoim, Ao Leite com Café, Ao Leite com Confeitos, Ao Leite com Cookies, Ao Leite com Flocos, Branco, Branco com Cookies, Branco com Flocos, Meio Amargo, Meio Amargo com Café.\nConsulte a disponibilidade.",
+  "imagem": "../../assets/uploads/chocolate-cacaudegran-barra-20gr-sabor-ao-leite.webp",
+  "imagens": [
+    "../../assets/uploads/chocolate-cacaudegran-barra-20gr-sabor-ao-leite-com-amendoim.webp",
+    "../../assets/uploads/chocolate-cacaudegran-barra-20gr-sabor-ao-leite-com-cafe.webp",
+    "../../assets/uploads/chocolate-cacaudegran-barra-20gr-sabor-ao-leite-com-confeitos.webp",
+    "../../assets/uploads/chocolate-cacaudegran-barra-20gr-sabor-ao-leite-com-cookies.webp",
+    "../../assets/uploads/chocolate-cacaudegran-barra-20gr-sabor-ao-leite-com-flocos.webp",
+    "../../assets/uploads/chocolate-cacaudegran-barra-20gr-sabor-branco.webp",
+    "../../assets/uploads/chocolate-cacaudegran-barra-20gr-sabor-branco-com-cookies.webp",
+    "../../assets/uploads/chocolate-cacaudegran-barra-20gr-sabor-branco-com-flocos.webp",
+    "../../assets/uploads/chocolate-cacaudegran-barra-20gr-sabor-meio-amargo.webp",
+    "../../assets/uploads/chocolate-cacaudegran-barra-20gr-sabor-meio-amargo-com-cafe.webp"
+  ],
+  "preco": 4.98,
+  "destaque": false,
+  "disponivel_na_cesta": true,
+  "ativo": true,
+  "ordem": 43
+}

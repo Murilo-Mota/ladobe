@@ -1,0 +1,13 @@
+{
+  "nome": "Bombons Cacaudegran Kit Sortidos 8gr",
+  "categoria": "chocolates",
+  "resumo": "Bombons sortidos 8g",
+  "descricao": "",
+  "imagem": "../../assets/uploads/bombons-cacaudegran-kit-sortidos-8gr.webp",
+  "imagens": [],
+  "preco": 9.9,
+  "destaque": false,
+  "disponivel_na_cesta": true,
+  "ativo": true,
+  "ordem": 40
+}

@@ -1,14 +1,14 @@
 {
   "imagens": [
-    "../../assets/uploads/momento-branco.jpeg",
-    "../../assets/uploads/momento-meio-amargo.jpeg"
+    "../../assets/uploads/chocolate-cacaudegran-momento-degran-caixa-48gr-sabor-branco.webp",
+    "../../assets/uploads/chocolate-cacaudegran-momento-degran-caixa-48gr-sabor-50-cacau.webp"
   ],
   "destaque": false,
   "descricao": "Sabores: Ao Leite, Branco, 50% Cacau.\nConsulte a disponibilidade.",
   "ordem": 2,
   "preco": 17.9,
   "ativo": true,
-  "imagem": "../../assets/uploads/momento-ao-leite.jpeg",
+  "imagem": "../../assets/uploads/chocolate-cacaudegran-momento-degran-caixa-48gr-sabor-ao-leite.webp",
   "categoria": "chocolates",
   "resumo": "Contém 6 bombons 8gr",
   "nome": "Chocolate Cacaudegran Momento Degran Caixa 48gr",

@@ -1,0 +1,13 @@
+{
+  "nome": "Cesta Tinindo Trincando",
+  "categoria": "presentes",
+  "resumo": "Clássica de Natal, na caixa de madeira",
+  "descricao": "Clássica de Natal, na caixa de madeira.\n\nO que vem na cesta:\n• 1x Panetone 400g com gotas de chocolate\n• 1x Almofada Crespinho 60g ao leite\n• 1x Pipoca com chocolate branco 60g\n• 2x Bombom 12g ao leite\n• 2x Bombom 8g sortido\n• 1x Momento Degran 50% 48g\n\nEmbalagem: Caixa de madeira Lado Bê com alça 27x20",
+  "imagem": "../../assets/uploads/cesta-tinindo-trincando.webp",
+  "imagens": [],
+  "preco": 112.9,
+  "destaque": false,
+  "disponivel_na_cesta": false,
+  "ativo": true,
+  "ordem": 27
+}

@@ -1,0 +1,13 @@
+{
+  "nome": "Chocolate Cacaudegran Coração Doce Caixa 48gr",
+  "categoria": "chocolates",
+  "resumo": "48g",
+  "descricao": "",
+  "imagem": "../../assets/uploads/chocolate-cacaudegran-coracao-doce-caixa-48gr.webp",
+  "imagens": [],
+  "preco": 16.9,
+  "destaque": false,
+  "disponivel_na_cesta": true,
+  "ativo": true,
+  "ordem": 39
+}

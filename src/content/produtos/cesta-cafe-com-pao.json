@@ -1,0 +1,13 @@
+{
+  "nome": "Cesta Café com Pão",
+  "categoria": "presentes",
+  "resumo": "Café especial, panetone e chocolates",
+  "descricao": "Café especial, panetone e chocolates.\n\nO que vem na cesta:\n• 1x Xícara Borboleta com pires\n• 1x Barra 20g ao leite\n• 1x Barra 20g ao leite com café\n• 3x Bombom 12g ao leite\n• 1x Pão de mel 100g\n• 1x Panetone 400g com gotas de chocolate\n• 1x Café Arte Laurina 250g\n\nEmbalagem: Caixa cesta retangular",
+  "imagem": "../../assets/uploads/cesta-cafe-com-pao.webp",
+  "imagens": [],
+  "preco": 160.08,
+  "destaque": false,
+  "disponivel_na_cesta": false,
+  "ativo": true,
+  "ordem": 26
+}

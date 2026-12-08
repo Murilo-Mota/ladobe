@@ -1,0 +1,13 @@
+{
+  "nome": "Guirlanda de Natal",
+  "categoria": "presentes",
+  "resumo": "A sacola festiva com o melhor do Natal",
+  "descricao": "A sacola festiva com o melhor do Natal.\n\nO que vem na cesta:\n• 1x Pipoca com chocolate ao leite 60g\n• 1x Almofada Crespinho 60g ao leite\n• 1x Mini panetone 80g\n• 1x Alfajor 55g ao leite\n• 1x Barra 20g ao leite\n• 3x Bombom 8g sortido\n\nEmbalagem: Sacola Guirlanda",
+  "imagem": "../../assets/uploads/guirlanda-de-natal.webp",
+  "imagens": [],
+  "preco": 69.9,
+  "destaque": false,
+  "disponivel_na_cesta": false,
+  "ativo": true,
+  "ordem": 21
+}

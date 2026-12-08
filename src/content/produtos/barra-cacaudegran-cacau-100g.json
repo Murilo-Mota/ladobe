@@ -1,5 +1,13 @@
 {
-  "imagens": [],
+  "imagens": [
+    "../../assets/uploads/chocolate-cacaudegran-mais-cacau-barra-100gr-sabor-42-ao-leite.webp",
+    "../../assets/uploads/chocolate-cacaudegran-mais-cacau-barra-100gr-sabor-50-com-acucar-de-coco.webp",
+    "../../assets/uploads/chocolate-cacaudegran-mais-cacau-barra-100gr-sabor-60-ao-leite.webp",
+    "../../assets/uploads/chocolate-cacaudegran-mais-cacau-barra-100gr-sabor-60-com-leite-de-coco.webp",
+    "../../assets/uploads/chocolate-cacaudegran-mais-cacau-barra-100gr-sabor-70-cacau.webp",
+    "../../assets/uploads/chocolate-cacaudegran-mais-cacau-barra-100gr-sabor-70-com-acucar-de-coco.webp",
+    "../../assets/uploads/chocolate-cacaudegran-mais-cacau-barra-100gr-sabor-80-cacau.webp"
+  ],
   "destaque": false,
   "descricao": "Linha +Cacau: maior concentração de cacau, chegando a 80%.\nSabores: 42% Ao Leite, 50% com Açúcar de Coco, 60% Ao Leite, 60% com Leite de Coco, 70% Cacau, 70% com Açúcar de Coco, 80% Cacau.\nConsulte a disponibilidade.",
   "ordem": 4,

@@ -1,0 +1,13 @@
+{
+  "nome": "Bombom Cacaudegran Recheado 14gr",
+  "categoria": "chocolates",
+  "resumo": "Unidade 14g",
+  "descricao": "Sabores: Ovomaltine, Maracujá, Rum e Pimenta.\nConsulte a disponibilidade.",
+  "imagem": "../../assets/uploads/bombom-cacaudegran-recheado-14gr-sabor-ovomaltine.webp",
+  "imagens": [],
+  "preco": 3.99,
+  "destaque": false,
+  "disponivel_na_cesta": true,
+  "ativo": true,
+  "ordem": 41
+}

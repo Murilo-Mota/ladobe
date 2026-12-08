@@ -1,0 +1,13 @@
+{
+  "nome": "Lata de Natal Doces com Bombons Cacaudegran",
+  "categoria": "especial-de-natal",
+  "resumo": "Lata decorada com bombons",
+  "descricao": "",
+  "imagem": "../../assets/uploads/lata-de-natal-doces-com-bombons-cacaudegran.webp",
+  "imagens": [],
+  "preco": 49.9,
+  "destaque": false,
+  "disponivel_na_cesta": true,
+  "ativo": true,
+  "ordem": 32
+}

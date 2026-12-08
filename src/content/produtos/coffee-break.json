@@ -1,0 +1,13 @@
+{
+  "nome": "Coffee Break",
+  "categoria": "presentes",
+  "resumo": "Para o café da tarde ficar especial",
+  "descricao": "Para o café da tarde ficar especial.\n\nO que vem na cesta:\n• 1x Caneca de porcelana Creamy 260ml\n• 1x Café Drip Orfeu orgânico (sachê)\n• 1x Kit 5 bombons sortidos 8g\n• 1x Barra 20g meio amargo\n\nEmbalagem: Cesta Coffee Break MDF Lado Bê",
+  "imagem": "../../assets/uploads/coffee-break.webp",
+  "imagens": [],
+  "preco": 59.99,
+  "destaque": false,
+  "disponivel_na_cesta": false,
+  "ativo": true,
+  "ordem": 25
+}

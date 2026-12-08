@@ -1,0 +1,13 @@
+{
+  "nome": "Kit Cachepô Pinheiro de Natal Cacaudegran com Chocolates",
+  "categoria": "especial-de-natal",
+  "resumo": "Cachepô natalino com chocolates",
+  "descricao": "",
+  "imagem": "../../assets/uploads/kit-cachepo-pinheiro-de-natal-cacaudegran-com-chocolates.webp",
+  "imagens": [],
+  "preco": 42.0,
+  "destaque": false,
+  "disponivel_na_cesta": true,
+  "ativo": true,
+  "ordem": 31
+}

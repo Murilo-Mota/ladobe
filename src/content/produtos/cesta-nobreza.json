@@ -1,0 +1,13 @@
+{
+  "nome": "Cesta Nobreza",
+  "categoria": "presentes",
+  "resumo": "Caixa com alça, espumante e geleia",
+  "descricao": "Caixa com alça, espumante e geleia.\n\nO que vem na cesta:\n• 1x Almofada Crespinho 60g branco\n• 1x Espumante Garibaldi Moscatel 375ml\n• 1x +Cacau 20g 70% cacau\n• 1x +Cacau 20g 50% com açúcar de coco\n• 1x Geleia Essências dos Canyons 170g\n• 1x Mini panetone Lado Bê 80g\n\nEmbalagem: Caixa de madeira Lado Bê com alça 27x20",
+  "imagem": "../../assets/uploads/cesta-nobreza.webp",
+  "imagens": [],
+  "preco": 117.9,
+  "destaque": false,
+  "disponivel_na_cesta": false,
+  "ativo": true,
+  "ordem": 29
+}

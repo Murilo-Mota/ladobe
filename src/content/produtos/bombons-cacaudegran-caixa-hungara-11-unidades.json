@@ -1,0 +1,13 @@
+{
+  "nome": "Bombons Cacaudegran Caixa Húngara 11 Unidades",
+  "categoria": "chocolates",
+  "resumo": "11 bombons",
+  "descricao": "",
+  "imagem": "../../assets/uploads/bombons-cacaudegran-caixa-hungara-11-unidades.webp",
+  "imagens": [],
+  "preco": 64.9,
+  "destaque": false,
+  "disponivel_na_cesta": true,
+  "ativo": true,
+  "ordem": 37
+}
