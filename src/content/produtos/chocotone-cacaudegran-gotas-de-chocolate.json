@@ -5,9 +5,10 @@
   "destaque": false,
   "ordem": 0,
   "ativo": true,
-  "imagem": "../../assets/uploads/panetone-lado-branco.jpeg",
+  "imagem": "../../assets/uploads/panetone-cacaudegran-caixa-400gr-com-gotas-de-chocolate.png",
   "categoria": "especial-de-natal",
   "resumo": "Caixa 400gr",
-  "nome": "Chocotone CacauDegran Gotas de Chocolate ",
-  "disponivel_na_cesta": true
+  "nome": "Panetone Cacaudegran Caixa 400gr com Gotas de Chocolate",
+  "disponivel_na_cesta": true,
+  "preco": 44.9
 }

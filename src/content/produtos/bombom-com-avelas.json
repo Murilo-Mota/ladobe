@@ -1,13 +1,13 @@
 {
   "imagens": [],
   "destaque": false,
-  "descricao": "Linha +CACAU sabores especiais e maior concentração de cacau chegando a 80% de cacau, além de opções com leite de coco, açúcar de coco e outros. ",
+  "descricao": "Linha +Cacau: maior concentração de cacau, chegando a 80%.\nSabores: 40% com Leite de Coco, 50% com Açúcar de Coco, 60% Ao Leite, 70% Cacau, 70% com Açúcar de Coco, 80% Cacau.\nConsulte a disponibilidade.",
   "ordem": 4,
-  "preco": 5.49,
+  "preco": 6.49,
   "ativo": true,
   "imagem": "../../assets/uploads/mais-cacau-20g.jpeg",
   "categoria": "chocolates",
   "resumo": "Consultar Sabores",
-  "nome": "Barra Cacaudegran +CACAU 20g",
+  "nome": "Chocolate Cacaudegran +Cacau Barra 20gr",
   "disponivel_na_cesta": true
 }

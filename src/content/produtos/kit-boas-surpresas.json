@@ -1,13 +1,13 @@
 {
   "imagens": [],
   "destaque": false,
-  "descricao": "Presente montado em uma belíssima bolsa com os itens que você preferir.",
+  "descricao": "Pequena, charmosa e perfeita para lembrancinhas.\n\nO que vem na cesta:\n• 1x Mini panetone 80g\n• 1x Kit bombons sortidos 8g\n\nEmbalagem: Bolsa acrílica",
   "ordem": 14,
-  "preco": null,
+  "preco": 29.9,
   "ativo": true,
-  "imagem": "../../assets/uploads/bolsa-transparente.jpeg",
+  "imagem": "../../assets/uploads/kit-lado-be.png",
   "categoria": "presentes",
-  "resumo": "Combinação para presentear - sugestão",
-  "nome": "Kit Doce Surpresa",
+  "resumo": "Pequena, charmosa e perfeita para lembrancinhas",
+  "nome": "Kit Lado Bê",
   "disponivel_na_cesta": true
 }

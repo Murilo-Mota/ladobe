@@ -1,13 +1,13 @@
 {
   "imagens": [],
   "destaque": true,
-  "descricao": "Consultar sabores.",
+  "descricao": "Sabores: Ao Leite, Ao Leite com Amendoim, Ao Leite com Café, Ao Leite com Confeitos, Ao Leite com Cookies, Ao Leite com Flocos, Branco, Branco com Flocos, Meio Amargo, Meio Amargo com Café.\nConsulte a disponibilidade.",
   "ordem": 0,
   "preco": 24.9,
   "ativo": true,
   "imagem": "../../assets/uploads/whatsapp-image-2026-11-29-at-15.50.10.jpeg",
   "categoria": "chocolates",
   "resumo": "Chocolates barra 100gr",
-  "nome": "Barra Cacaudegran 100gr",
+  "nome": "Chocolate Cacaudegran Barra 100gr",
   "disponivel_na_cesta": true
 }

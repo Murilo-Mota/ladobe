@@ -1,13 +1,13 @@
 {
   "imagens": [],
   "destaque": false,
-  "descricao": "Produtos CacauDegran selecionados e embalados em um belo cachepô - pronto para presentear!",
+  "descricao": "Um mimo vermelho cheio de doçura.\n\nO que vem na cesta:\n• 1x Alfajor 55g ao leite\n• 1x Pipoca com chocolate ao leite 60g\n• 1x Coração Craft 48g\n• 1x Cone de drágeas 75g mista\n• 1x Bombom 12g ao leite\n\nEmbalagem: Cachepô duplo vermelho",
   "ordem": 14,
   "preco": 59.9,
   "ativo": true,
-  "imagem": "../../assets/uploads/cachepo-cacaudegran.jpeg",
+  "imagem": "../../assets/uploads/cachepo-natalino.png",
   "categoria": "presentes",
-  "resumo": "Combinação para presentear - pronto",
-  "nome": "Cachepo Cacaudegran Vemelho",
+  "resumo": "Um mimo vermelho cheio de doçura",
+  "nome": "Cachepô Natalino",
   "disponivel_na_cesta": true
 }

@@ -3,8 +3,9 @@
   "disponivel_na_cesta": true,
   "ativo": true,
   "ordem": 0,
-  "nome": "Chocotone CacauDegran gotas de Chocolate Bau de Natal 80gr",
+  "nome": "Mini Panetone Cacaudegran Baú de Natal 80gr",
   "categoria": "especial-de-natal",
   "resumo": "Caixa decorada 80gr",
-  "imagem": "../../assets/uploads/panetone-80gr-bau.jpeg"
+  "imagem": "../../assets/uploads/mini-panetone-cacaudegran-bau-de-natal-80gr.png",
+  "preco": 16.9
 }
