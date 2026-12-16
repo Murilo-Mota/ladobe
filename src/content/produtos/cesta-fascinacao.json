@@ -1,0 +1,13 @@
+{
+  "nome": "Cesta Fascinação",
+  "categoria": "presentes",
+  "resumo": "Espumante, taças e chocolates finos no balde de acrílico",
+  "descricao": "Espumante, taças e chocolates finos no balde de acrílico.",
+  "imagem": "../../assets/uploads/cesta-fascinacao.jpeg",
+  "imagens": [],
+  "preco": 629.9,
+  "destaque": false,
+  "disponivel_na_cesta": false,
+  "ativo": true,
+  "ordem": 34
+}

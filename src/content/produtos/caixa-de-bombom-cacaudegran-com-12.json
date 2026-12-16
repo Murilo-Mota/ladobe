@@ -3,7 +3,7 @@
   "destaque": false,
   "descricao": "",
   "ordem": 3,
-  "preco": 34.9,
+  "preco": null,
   "ativo": true,
   "imagem": "../../assets/uploads/caixa-12.jpeg",
   "categoria": "chocolates",

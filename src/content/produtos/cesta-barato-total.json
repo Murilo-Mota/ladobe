@@ -1,0 +1,13 @@
+{
+  "nome": "Cesta Barato Total",
+  "categoria": "presentes",
+  "resumo": "Cerveja artesanal, café e chocolates na caixa de madeira",
+  "descricao": "Cerveja artesanal, café e chocolates na caixa de madeira.",
+  "imagem": "../../assets/uploads/cesta-barato-total.jpeg",
+  "imagens": [],
+  "preco": 119.9,
+  "destaque": false,
+  "disponivel_na_cesta": false,
+  "ativo": true,
+  "ordem": 27
+}

@@ -1,0 +1,13 @@
+{
+  "nome": "Cesta Doce Amanhecer",
+  "categoria": "presentes",
+  "resumo": "Café especial, panetone, xícara e chocolates",
+  "descricao": "Café especial, panetone, xícara e chocolates.",
+  "imagem": "../../assets/uploads/cesta-doce-amanhecer.jpeg",
+  "imagens": [],
+  "preco": 174.9,
+  "destaque": false,
+  "disponivel_na_cesta": false,
+  "ativo": true,
+  "ordem": 32
+}

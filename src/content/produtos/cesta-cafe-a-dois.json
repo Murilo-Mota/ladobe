@@ -1,0 +1,13 @@
+{
+  "nome": "Cesta Café a Dois",
+  "categoria": "presentes",
+  "resumo": "Cafés e chocolates para dividir",
+  "descricao": "Cafés e chocolates para dividir.",
+  "imagem": "../../assets/uploads/cesta-cafe-a-dois.jpeg",
+  "imagens": [],
+  "preco": 110.0,
+  "destaque": false,
+  "disponivel_na_cesta": false,
+  "ativo": true,
+  "ordem": 25
+}

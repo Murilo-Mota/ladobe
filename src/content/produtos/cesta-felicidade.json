@@ -1,0 +1,13 @@
+{
+  "nome": "Cesta Felicidade",
+  "categoria": "presentes",
+  "resumo": "Panetone, espumante em lata e chocolates na caixa de madeira",
+  "descricao": "Panetone, espumante em lata e chocolates na caixa de madeira.",
+  "imagem": "../../assets/uploads/cesta-felicidade.jpeg",
+  "imagens": [],
+  "preco": 60.0,
+  "destaque": false,
+  "disponivel_na_cesta": false,
+  "ativo": true,
+  "ordem": 21
+}

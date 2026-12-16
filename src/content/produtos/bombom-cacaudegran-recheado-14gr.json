@@ -5,7 +5,7 @@
   "descricao": "Sabores: Ovomaltine, Maracujá, Rum e Pimenta.\nConsulte a disponibilidade.",
   "imagem": "../../assets/uploads/bombom-cacaudegran-recheado-14gr-sabor-ovomaltine.webp",
   "imagens": [],
-  "preco": 3.99,
+  "preco": null,
   "destaque": false,
   "disponivel_na_cesta": true,
   "ativo": true,

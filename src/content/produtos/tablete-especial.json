@@ -6,7 +6,7 @@
   "destaque": false,
   "descricao": "Sabores: Ao Leite, Branco, Meio Amargo.\nConsulte a disponibilidade.",
   "ordem": 1,
-  "preco": 7.99,
+  "preco": null,
   "ativo": true,
   "imagem": "../../assets/uploads/alfajor-cacaudegran-55gr-sabor-ao-leite.webp",
   "categoria": "chocolates",

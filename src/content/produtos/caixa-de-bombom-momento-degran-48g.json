@@ -6,7 +6,7 @@
   "destaque": false,
   "descricao": "Sabores: Ao Leite, Branco, 50% Cacau.\nConsulte a disponibilidade.",
   "ordem": 2,
-  "preco": 17.9,
+  "preco": null,
   "ativo": true,
   "imagem": "../../assets/uploads/chocolate-cacaudegran-momento-degran-caixa-48gr-sabor-ao-leite.webp",
   "categoria": "chocolates",

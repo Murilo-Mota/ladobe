@@ -1,0 +1,13 @@
+{
+  "nome": "Cesta Pérola Negra",
+  "categoria": "presentes",
+  "resumo": "Vinho, geleia, panetone e chocolates na caixa de madeira",
+  "descricao": "Vinho, geleia, panetone e chocolates na caixa de madeira.",
+  "imagem": "../../assets/uploads/cesta-perola-negra.jpeg",
+  "imagens": [],
+  "preco": 119.9,
+  "destaque": false,
+  "disponivel_na_cesta": false,
+  "ativo": true,
+  "ordem": 28
+}

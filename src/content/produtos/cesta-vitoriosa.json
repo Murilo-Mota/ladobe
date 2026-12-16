@@ -1,0 +1,13 @@
+{
+  "nome": "Cesta Vitoriosa",
+  "categoria": "presentes",
+  "resumo": "Espumante brut e chocolates no baú de palha",
+  "descricao": "Espumante brut e chocolates no baú de palha.",
+  "imagem": "../../assets/uploads/cesta-vitoriosa.jpeg",
+  "imagens": [],
+  "preco": 164.9,
+  "destaque": false,
+  "disponivel_na_cesta": false,
+  "ativo": true,
+  "ordem": 30
+}

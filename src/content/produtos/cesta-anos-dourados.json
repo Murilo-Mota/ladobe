@@ -1,0 +1,13 @@
+{
+  "nome": "Cesta Anos Dourados",
+  "categoria": "presentes",
+  "resumo": "Moscatel, geleia de amora, cafés e chocolates",
+  "descricao": "Moscatel, geleia de amora, cafés e chocolates.",
+  "imagem": "../../assets/uploads/cesta-anos-dourados.jpeg",
+  "imagens": [],
+  "preco": 72.49,
+  "destaque": false,
+  "disponivel_na_cesta": false,
+  "ativo": true,
+  "ordem": 23
+}

@@ -7,7 +7,7 @@
   "imagens": [
     "../../assets/uploads/pipoca-com-chocolate-cacaudegran-60gr-sabor-branco.webp"
   ],
-  "preco": 11.9,
+  "preco": null,
   "destaque": false,
   "disponivel_na_cesta": true,
   "ativo": true,

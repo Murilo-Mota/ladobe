@@ -1,0 +1,13 @@
+{
+  "nome": "Cesta Doce Presença",
+  "categoria": "presentes",
+  "resumo": "Pão de mel e bombons na caixa branca",
+  "descricao": "Pão de mel e bombons na caixa branca.",
+  "imagem": "../../assets/uploads/cesta-doce-presenca.jpeg",
+  "imagens": [],
+  "preco": 64.9,
+  "destaque": false,
+  "disponivel_na_cesta": false,
+  "ativo": true,
+  "ordem": 22
+}

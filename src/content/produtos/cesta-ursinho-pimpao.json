@@ -1,0 +1,15 @@
+{
+  "nome": "Cesta Ursinho Pimpão",
+  "categoria": "presentes",
+  "resumo": "Pelúcia e chocolates na cesta de palha, com laço amarelo ou verde",
+  "descricao": "Pelúcia e chocolates na cesta de palha, com laço amarelo ou verde.",
+  "imagem": "../../assets/uploads/cesta-ursinho-pimpao.jpeg",
+  "imagens": [
+    "../../assets/uploads/cesta-ursinho-pimpao-verde.jpeg"
+  ],
+  "preco": 89.9,
+  "destaque": false,
+  "disponivel_na_cesta": false,
+  "ativo": true,
+  "ordem": 24
+}

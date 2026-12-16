@@ -3,7 +3,7 @@
   "destaque": true,
   "descricao": "",
   "ordem": 2,
-  "preco": 8.49,
+  "preco": null,
   "ativo": true,
   "imagem": "../../assets/uploads/pao-de-mel.jpeg",
   "categoria": "chocolates",

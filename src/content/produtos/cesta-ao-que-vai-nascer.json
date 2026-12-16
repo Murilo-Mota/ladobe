@@ -1,0 +1,13 @@
+{
+  "nome": "Cesta Ao Que Vai Nascer",
+  "categoria": "presentes",
+  "resumo": "Vinho, chocolates e delícias na cesta de vime",
+  "descricao": "Vinho, chocolates e delícias na cesta de vime.",
+  "imagem": "../../assets/uploads/cesta-ao-que-vai-nascer.jpeg",
+  "imagens": [],
+  "preco": 209.9,
+  "destaque": false,
+  "disponivel_na_cesta": false,
+  "ativo": true,
+  "ordem": 33
+}

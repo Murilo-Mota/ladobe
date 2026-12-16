@@ -1,0 +1,13 @@
+{
+  "nome": "Cesta Brisa do Mar",
+  "categoria": "presentes",
+  "resumo": "Vinho rosé, taça e bombons na caixa com alça",
+  "descricao": "Vinho rosé, taça e bombons na caixa com alça.",
+  "imagem": "../../assets/uploads/cesta-brisa-do-mar.jpeg",
+  "imagens": [],
+  "preco": 169.9,
+  "destaque": false,
+  "disponivel_na_cesta": false,
+  "ativo": true,
+  "ordem": 31
+}

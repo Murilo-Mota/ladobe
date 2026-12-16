@@ -1,0 +1,13 @@
+{
+  "nome": "Bandeja Só Nós Dois",
+  "categoria": "presentes",
+  "resumo": "Café especial, duas canecas, pão de mel e bombons",
+  "descricao": "Café especial, duas canecas, pão de mel e bombons.",
+  "imagem": "../../assets/uploads/bandeja-so-nos-dois.jpeg",
+  "imagens": [],
+  "preco": 144.9,
+  "destaque": false,
+  "disponivel_na_cesta": false,
+  "ativo": true,
+  "ordem": 29
+}

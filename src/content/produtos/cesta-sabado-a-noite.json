@@ -1,0 +1,13 @@
+{
+  "nome": "Cesta Sábado à Noite",
+  "categoria": "presentes",
+  "resumo": "Cerveja e chocolates para curtir a noite",
+  "descricao": "Cerveja e chocolates para curtir a noite.",
+  "imagem": "../../assets/uploads/cesta-sabado-a-noite.jpeg",
+  "imagens": [],
+  "preco": 60.0,
+  "destaque": false,
+  "disponivel_na_cesta": false,
+  "ativo": true,
+  "ordem": 20
+}

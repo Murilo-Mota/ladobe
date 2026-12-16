@@ -1,0 +1,13 @@
+{
+  "nome": "Cesta O Grande Amor",
+  "categoria": "presentes",
+  "resumo": "Espumante e bombons na cesta com laço vermelho",
+  "descricao": "Espumante e bombons na cesta com laço vermelho.",
+  "imagem": "../../assets/uploads/cesta-o-grande-amor.jpeg",
+  "imagens": [],
+  "preco": 115.0,
+  "destaque": false,
+  "disponivel_na_cesta": false,
+  "ativo": true,
+  "ordem": 26
+}
